@@ -1,0 +1,9 @@
+SpeechRecognition
+pyaudio
+pyttsx3
+pydub
+gtts
+opencv-python
+pytesseract
+playsound
+pygame
